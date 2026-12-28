@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>La mise en place du CSE</title><style>:root{--ink:#172726;--green:#285f66;--teal:#357f7e;--yellow:#fbb829;--rose:#885f66;--ochre:#9c6314;--paper:#faf8f3}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:1.0625rem/1.6 "Avenir Next LT Pro",Calibri,Arial,sans-serif}header,main,footer{max-width:70rem;margin:auto;padding:1.25rem clamp(1rem,4vw,3rem)}header{display:flex;align-items:center;gap:1rem;color:var(--green);font-weight:bold}header img{width:5rem;height:auto}h1,h2{font-family:"Sabon Next LT",Georgia,serif;color:var(--green);line-height:1.12}h1{font-size:clamp(2.5rem,6vw,4.7rem);margin:.2em 0}h2{font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 .65em}p{margin:.5em 0}a{color:var(--green);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:4px}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}.hero img{display:block;width:100%;height:auto;border-radius:1rem}.date{font-weight:bold;color:var(--green)}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:.9rem 0}.button{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;background:var(--green);color:white;padding:.65rem 1rem;border-radius:.5rem;text-decoration:none;font-weight:bold}.yellow{background:var(--yellow);color:#211800}.button:hover{text-decoration:underline}.button small{font-weight:normal}.panel{margin-top:2rem;background:white;padding:clamp(1rem,4vw,2rem);border-radius:1rem;border-top:3px solid var(--teal)}details{border-bottom:1px solid #d6dfdc}summary{cursor:pointer;padding:.85rem 0;font-weight:bold;color:var(--green)}blockquote{margin:0;color:var(--rose);font:italic 28pt/1.25 "Freestyle Script","Segoe Script",Georgia,serif}address{font-style:normal}iframe{display:block;width:100%;height:17rem;border:0;border-radius:.5rem;margin-top:.75rem}footer{margin-top:1rem;border-top:1px solid #d6dfdc}.skip{position:absolute;left:1rem;top:1rem;background:white;padding:.5rem;transform:translateY(-200%)}.skip:focus{transform:none}@media(max-width:46rem){.hero{grid-template-columns:1fr;gap:1rem}}</style></head>
+<body><a class="skip" href="#contenu">Aller au contenu</a>
+<header><img src="logo.png" alt="">Anne MAACHE FORMATION</header>
+<main id="contenu"><section aria-labelledby="titre">
+<div class="hero"><div><p class="date">Formation en présentiel · Groupe Lépine</p><h1 id="titre">La mise en place du CSE</h1><p>Comprendre le rôle du CSE, analyser les informations de l’employeur et exercer son mandat à partir de situations concrètes.</p><p class="date">11, 12 et 13 janvier 2027</p><p>3 journées de 7 heures · De 9 h à 17 h</p><div class="actions"><a class="button yellow" href="questionnaires.html">Questionnaires</a></div></div><img src="illustration.png" alt="Des membres du CSE échangent autour de graphiques." fetchpriority="high"></div>
+<div class="panel"><h2>Programme de la formation</h2>
+<details><summary>La composition du CSE</summary><p>Les atouts et les spécificités du CSE, et le rôle de son bureau.</p></details>
+<details><summary>Le rôle de réclamation</summary><p>Distinguer réclamation et revendication, présenter une réclamation à l’employeur et assister les salariés. Exercice de mise en pratique.</p></details>
+<details><summary>Le rôle économique et professionnel</summary><p>Information et consultation du CSE, accès aux documents, étude de documents de l’entreprise et préparation d’une consultation.</p></details>
+<details><summary>Les moyens des élus du CSE</summary><p>Locaux, libre circulation, heures de délégation, outils de communication, statut de salarié protégé et budgets.</p></details>
+<details><summary>Les réunions</summary><p>Réunions plénières et extraordinaires, rôle de chacun, ordre du jour, compte rendu et procès-verbal. Étude de documents de réunion.</p></details>
+<details><summary>Le fonctionnement pratique du CSE</summary><p>Fonctionnement de l’instance, délit d’entrave, règlement intérieur et étude de documents.</p></details>
+</div>
+<div class="panel"><h2>Le mot de la formatrice</h2><blockquote>Ensemble, nous allons apprendre à optimiser votre mission d'élu(e) du CSE</blockquote></div>
+<div class="panel"><h2>Supports de formation</h2><div class="actions"><a class="button" href="programme.pdf" download>Télécharger le programme (PDF)</a><a class="button" href="livret-stagiaire.pdf" download>Télécharger le livret stagiaire (PDF)</a><a class="button" href="livret-stagiaire.html">Lire le livret en ligne</a></div></div>
+<div class="panel"><h2>Lieu de formation</h2><address>Groupe Lépine<br>175 rue Jacquard, 69730 Genay</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Groupe%20L%C3%A9pine%2C%20175%20rue%20Jacquard%2C%2069730%20Genay">Voir l’adresse dans Google Maps</a></p><details id="carte"><summary>Afficher la carte Google Maps</summary><div id="plan" data-url="https://maps.google.com/maps?q=Groupe%20L%C3%A9pine%2C%20175%20rue%20Jacquard%2C%2069730%20Genay&amp;output=embed"></div></details><script>
+document.getElementById('carte').addEventListener('toggle', (event) => {
+  const plan = document.getElementById('plan');
+  if (!event.currentTarget.open || plan.firstElementChild) return;
+  const frame = document.createElement('iframe');
+  frame.title = 'Carte du lieu de formation à Genay';
+  frame.referrerPolicy = 'no-referrer';
+  frame.src = plan.dataset.url;
+  plan.append(frame);
+});
+</script></div>
+</section></main>
+<footer><div class="actions"><a href="https://maache-formation.com/contact/">Contacter la formatrice</a><a href="https://maache-formation.com/">Inclusion et handicap · site de l’organisme</a></div></footer>
+</body></html>
